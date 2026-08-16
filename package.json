@@ -1,6 +1,6 @@
 {
   "name": "dsh-alive",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-token online status indicator for the DeepSeek Harness (dsh) web UI. 零 token 在线状态指示器：在会话头部常驻显示 ● 在线 / ● 离线，每 15 秒自动检测一次，不消耗 token。",
   "type": "module",
   "main": "./dsh/index.js",

@@ -20,6 +20,14 @@ An always-visible **● Online / ● Offline** indicator in the conversation hea
 - ✅ 开箱即用，无需任何配置
 - ✅ 服务挂了立刻变红点，恢复后自动变回绿点
 
+## 截图 / Screenshots
+
+**● 在线（绿色）| ● 离线（红色）** — 会话窗口右上角常驻显示：
+
+| 在线 / Online | 离线 / Offline |
+| --- | --- |
+| ![在线](docs/screenshots/online.png) | ![离线](docs/screenshots/offline.png) |
+
 ## 工作原理 / How it works
 
 ```
