@@ -1,0 +1,4 @@
+# dsh-alive: mount the zero-token online status indicator.
+- insert:
+    - id: dsh-alive
+      name: 'dsh-alive'
