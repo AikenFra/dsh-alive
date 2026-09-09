@@ -1,6 +1,6 @@
 {
   "name": "dsh-alive",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Zero-token online status indicator for the DeepSeek Harness (dsh) web UI. 零 token 在线状态指示器：在会话头部常驻显示 ● 在线 / ● 离线，每 15 秒自动检测一次，不消耗 token。",
   "type": "module",
   "main": "./dsh/index.js",
@@ -36,6 +36,14 @@
   },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
-    "client": { "inject": ["@deepseek-ai/dsh-client-ui-conversation"], "platform": "web" }
+    "client": { "inject": ["@deepseek-ai/dsh-client-ui-conversation"], "platform": "web" },
+    "compatibility": {
+      "dsh": ">=0.1.0-rc.6 <0.2.0",
+      "dshReleases": {
+        "0.1.2-alpha.5": "compatible",
+        "0.1.2-rc.1": "compatible",
+        "0.1.3-alpha.1": "compatible"
+      }
+    }
   }
 }
